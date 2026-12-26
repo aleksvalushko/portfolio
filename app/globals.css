@@ -7,7 +7,7 @@
 	--surface: #ffffff;
 	--text: #10151f;
 	--muted: #5c6778;
-	--line: rgb(16 21 31 / 0.1);
+	--line: #c0cde0;
 	--accent: #2563eb;
 }
 
@@ -16,7 +16,7 @@
 	--surface: #0c1220;
 	--text: #f4f7fb;
 	--muted: #8b95a8;
-	--line: rgb(255 255 255 / 0.08);
+	--line: #1d2a3d;
 	--accent: #3b82f6;
 }
 

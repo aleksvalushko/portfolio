@@ -33,7 +33,7 @@ export default async function RootLayout({ children, params }: LayoutProps<'/[lo
 		<html
 			lang={locale}
 			className={`dark ${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
-			<body className='bg-bg flex min-h-full flex-col'>{children}</body>
+			<body className='bg-bg flex min-h-full flex-col px-4.5'>{children}</body>
 		</html>
 	);
 }
