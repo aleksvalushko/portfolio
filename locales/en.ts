@@ -6,7 +6,7 @@ export const en: typeof ru = {
 		openToWork: 'Open to opportunities',
 	},
 	nav: {
-		expertise: 'Expertise',
+		specialisation: 'Specialisation',
 		experience: 'Experience',
 		contacts: 'Contacts',
 	},

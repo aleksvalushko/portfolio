@@ -1,6 +1,22 @@
 'use client';
 
+import { useLayoutEffect } from 'react';
+import { Moon, Sun } from 'lucide-react';
+
+function applyStoredTheme() {
+	const stored = localStorage.getItem('theme');
+	const isDark =
+		stored === 'dark' ||
+		(stored !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+
+	document.documentElement.classList.toggle('dark', isDark);
+}
+
 export function ThemeToggle() {
+	useLayoutEffect(() => {
+		applyStoredTheme();
+	}, []);
+
 	function toggleTheme() {
 		const root = document.documentElement;
 		const nextIsDark = !root.classList.contains('dark');
@@ -10,8 +26,13 @@ export function ThemeToggle() {
 	}
 
 	return (
-		<button type='button' onClick={toggleTheme} aria-label='Переключить тему'>
-			Тема
+		<button
+			type='button'
+			onClick={toggleTheme}
+			aria-label='Переключить тему'
+			className='header-btns-wrapper hover:bg-surface-hover cursor-pointer p-2.5'>
+			<Sun className='text-accent size-5 dark:hidden' />
+			<Moon className='text-accent hidden size-5 dark:block' />
 		</button>
 	);
 }

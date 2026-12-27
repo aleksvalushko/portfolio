@@ -1,10 +1,10 @@
 export const ru = {
 	header: {
-		logo: 'АВ',
+		logo: 'AV',
 		openToWork: 'Открыт к предложениям',
 	},
 	nav: {
-		expertise: 'Экспертиза',
+		specialisation: 'Специализация',
 		experience: 'Опыт',
 		contacts: 'Контакты',
 	},

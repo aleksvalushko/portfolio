@@ -2,6 +2,8 @@ import type { Metadata } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
 import { notFound } from 'next/navigation';
 import '../globals.css';
+import { isLocale } from '@/types';
+import { InlineScript } from '@/helpers';
 
 const geistSans = Geist({
 	variable: '--font-geist-sans',
@@ -25,15 +27,21 @@ export function generateStaticParams() {
 export default async function RootLayout({ children, params }: LayoutProps<'/[locale]'>) {
 	const { locale } = await params;
 
-	if (locale !== 'ru' && locale !== 'en') {
+	if (!isLocale(locale)) {
 		notFound();
 	}
 
 	return (
 		<html
 			lang={locale}
-			className={`dark ${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
-			<body className='bg-bg flex min-h-full flex-col px-4.5'>{children}</body>
+			suppressHydrationWarning
+			className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
+			<head>
+				<InlineScript
+					html={`(function(){try{var t=localStorage.getItem('theme');var d=t==='dark'||(t!=='light'&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.classList.toggle('dark',d);}catch(e){}})();`}
+				/>
+			</head>
+			<body className='bg-background flex min-h-full flex-col items-center px-4.5'>{children}</body>
 		</html>
 	);
 }
