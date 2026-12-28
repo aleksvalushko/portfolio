@@ -30,9 +30,9 @@ export function ThemeToggle() {
 			type='button'
 			onClick={toggleTheme}
 			aria-label='Переключить тему'
-			className='header-btns-wrapper hover:bg-surface-hover cursor-pointer p-2.5'>
-			<Sun className='text-accent size-5 dark:hidden' />
-			<Moon className='text-accent hidden size-5 dark:block' />
+			className='header-btns-wrapper hover:bg-surface-hover w-10 cursor-pointer'>
+			<Sun className='text-accent size-4.5 dark:hidden' />
+			<Moon className='text-accent hidden size-4.5 dark:block' />
 		</button>
 	);
 }
