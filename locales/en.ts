@@ -6,12 +6,12 @@ export const en: typeof ru = {
 		openToWork: 'Open to opportunities',
 	},
 	nav: {
-		specialisation: 'Specialisation',
+		specialization: 'Specialization',
 		experience: 'Experience',
 		contacts: 'Contacts',
 	},
 	hero: {
-		specialisation: 'Frontend engineer',
+		specialization: 'Frontend engineer',
 		location: 'Minsk · Belarus',
 		name: 'Aleksey',
 		lastName: 'Valushko',
@@ -19,6 +19,9 @@ export const en: typeof ru = {
 		leadAccent: 'I have over five years of experience with Vue, React, and TypeScript.',
 		discuss: 'Discuss a project',
 		download: 'Download CV',
+	},
+	specialization: {
+		eyebrow: 'Specialization',
 	},
 	footer: {},
 };

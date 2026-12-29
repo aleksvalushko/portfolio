@@ -4,8 +4,8 @@ import { LOCALES } from '@/types';
 export function Nav({ nav, locale }: { nav: typeof ru.nav; locale: LOCALES }) {
 	return (
 		<section className='tablet:flex text-muted text-header hidden flex-row justify-around'>
-			<a href={`/${locale}#specialisation`} className='hover:text-text'>
-				{nav.specialisation}
+			<a href={`/${locale}#specialization`} className='hover:text-text'>
+				{nav.specialization}
 			</a>
 			<a href={`/${locale}#experience`} className='hover:text-text'>
 				{nav.experience}

@@ -4,12 +4,12 @@ export const ru = {
 		openToWork: 'Открыт к предложениям',
 	},
 	nav: {
-		specialisation: 'Специализация',
+		specialization: 'Специализация',
 		experience: 'Опыт',
 		contacts: 'Контакты',
 	},
 	hero: {
-		specialisation: 'Frontend-разработчик',
+		specialization: 'Frontend-разработчик',
 		location: 'Минск · Беларусь',
 		name: 'Алексей',
 		lastName: 'Валушко',
@@ -17,6 +17,9 @@ export const ru = {
 		leadAccent: 'Более 5 лет работаю с Vue, React и TypeScript.',
 		discuss: 'Обсудить проект',
 		download: 'Скачать CV',
+	},
+	specialization: {
+		eyebrow: 'Специализация',
 	},
 	footer: {},
 };

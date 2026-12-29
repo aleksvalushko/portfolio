@@ -7,7 +7,7 @@ export function Hero({ hero }: { hero: typeof ru.hero }) {
 			<div className='page'>
 				<div className='text-text border-line border-b py-15.5'>
 					<div className='text-muted flex flex-row justify-between font-mono text-[0.6875rem] tracking-[0.1rem] uppercase'>
-						<p>{hero.specialisation}</p>
+						<p>{hero.specialization}</p>
 						<p className='tablet:block hidden'>{hero.location}</p>
 					</div>
 					<h1 className='text-hero tablet:mt-15.5 mt-12 max-w-[59.375rem] font-medium'>
