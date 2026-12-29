@@ -3,7 +3,7 @@ import { LOCALES } from '@/types';
 
 export function Nav({ nav, locale }: { nav: typeof ru.nav; locale: LOCALES }) {
 	return (
-		<section className='nav:flex text-muted text-header hidden flex-row justify-around'>
+		<section className='tablet:flex text-muted text-header hidden flex-row justify-around'>
 			<a href={`/${locale}#specialisation`} className='hover:text-text'>
 				{nav.specialisation}
 			</a>

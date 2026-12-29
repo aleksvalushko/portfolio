@@ -49,37 +49,39 @@
 	--color-ambient-one: var(--ambient-one);
 	--color-ambient-two: var(--ambient-two);
 
-	--font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+	--font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
 	--font-mono: var(--font-geist-mono), ui-monospace, monospace;
 }
 
 @theme {
 	--breakpoint-*: initial;
 
-	--breakpoint-phone: 42.5rem; /* 680px */
-	--breakpoint-nav: 56.25rem; /* 900px */
-	--breakpoint-openToWork: 70rem; /* 1120px */
+	--breakpoint-tablet: 48rem; /* 768px */
+	--breakpoint-desktop: 64rem; /* 1024px */
 
 	--container-page: 73.75rem;
-
-	--text-logo: 1.25rem;
-	--text-logo--line-height: 1.2;
-	--text-logo--letter-spacing: -0.2rem;
 
 	--text-header: 0.875rem;
 
 	--text-body: 1rem;
 	--text-body--line-height: 1.6;
 
-	--text-hero: clamp(3.5rem, 10vw, 8rem);
-	--text-hero--line-height: 0.9;
+	--text-hero: clamp(5.5rem, 11vw, 9rem);
+	--text-hero--line-height: 0.86;
+	--text-hero--letter-spacing: -0.085em;
+}
+
+@layer components {
+	.page {
+		@apply max-w-page tablet:px-8 desktop:px-10 mx-auto w-full px-4.5;
+	}
 }
 
 body {
 	min-height: 100vh;
 	background: var(--background);
 	color: var(--text);
-	font-family: var(--font-sans);
+	font-family: var(--font-sans), sans-serif;
 }
 
 .header-btns-wrapper {
@@ -99,15 +101,16 @@ body {
 	min-height: 100%;
 	padding: 0.5rem;
 	font-size: var(--text-header);
+	border-radius: 4px;
 }
 
 .available {
 	align-items: center;
 	justify-self: end;
-	gap: 9px;
+	gap: 0.5rem;
 	font-family: 'Roboto Mono', monospace;
 	color: var(--muted);
-	font-size: 12px;
+	font-size: 0.75rem;
 	text-transform: uppercase;
 	letter-spacing: 0.06em;
 
@@ -130,4 +133,56 @@ body {
 	100% {
 		box-shadow: 0 0 0 0 rgba(91, 156, 255, 0.1);
 	}
+}
+
+.hero {
+	position: relative;
+	overflow: hidden;
+	background: var(--background);
+}
+
+.hero::before {
+	content: '';
+	position: absolute;
+	top: 16%;
+	right: 0;
+	width: 36rem;
+	height: 28rem;
+	transform: translateX(50%);
+	border-radius: 50%;
+	background: radial-gradient(circle, rgb(53 117 255 / 22%), transparent 70%);
+	pointer-events: none;
+	z-index: 0;
+}
+
+.hero > * {
+	position: relative;
+	z-index: 1;
+}
+
+.hero-last-name {
+	color: transparent;
+	-webkit-text-stroke: 1px var(--outline-ink);
+	paint-order: stroke fill;
+}
+
+.actions-button {
+	width: 100%;
+	height: 46px;
+	border-width: 1px;
+	padding: 0 4rem;
+	font-size: var(--text-header);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.5rem;
+	cursor: pointer;
+	transition:
+		transform 0.2s ease,
+		background-color 0.2s ease,
+		border-color 0.2s ease;
+}
+
+.actions-button:hover {
+	transform: translateY(-0.125rem);
 }

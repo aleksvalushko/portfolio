@@ -15,19 +15,23 @@ export function Header({
 	locale: LOCALES;
 }) {
 	return (
-		<header className='border-line nav:grid-cols-3 max-w-page phone:py-5 grid w-full grid-cols-[1fr_auto] items-center border-b py-2'>
-			<Link href={`/${locale}`} className='text-logo text-text font-mono font-bold uppercase'>
-				{header.logo}
-				<span className='text-accent'>.</span>
-			</Link>
-			<Nav nav={nav} locale={locale} />
-			<div className='flex flex-row items-center justify-end gap-3'>
-				<p className='available openToWork:flex hidden'>
-					<span></span>
-					{header.openToWork}
-				</p>
-				<LocaleSwitch locale={locale} />
-				<ThemeToggle />
+		<header className='page'>
+			<div className='border-line tablet:grid-cols-3 max-w-page tablet:py-5 grid w-full grid-cols-[1fr_auto] items-center border-b py-2'>
+				<Link
+					href={`/${locale}`}
+					className='leading-1.2 text-text font-mono text-[1.25rem] font-bold tracking-[-0.2rem] uppercase'>
+					{header.logo}
+					<span className='text-accent'>.</span>
+				</Link>
+				<Nav nav={nav} locale={locale} />
+				<div className='flex flex-row items-center justify-end gap-3'>
+					<p className='available desktop:flex hidden'>
+						<span></span>
+						{header.openToWork}
+					</p>
+					<LocaleSwitch locale={locale} />
+					<ThemeToggle />
+				</div>
 			</div>
 		</header>
 	);

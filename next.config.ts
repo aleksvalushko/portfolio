@@ -1,4 +1,5 @@
 import type { NextConfig } from 'next';
+import { EN } from '@/constants';
 
 const nextConfig: NextConfig = {
 	/* config options here */
@@ -16,7 +17,7 @@ const nextConfig: NextConfig = {
 		return [
 			{
 				source: '/',
-				destination: '/ru',
+				destination: `/${EN}`,
 				permanent: false,
 			},
 		];
