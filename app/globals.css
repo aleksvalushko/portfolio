@@ -69,11 +69,27 @@
 	--text-hero: clamp(5.5rem, 11vw, 9rem);
 	--text-hero--line-height: 0.86;
 	--text-hero--letter-spacing: -0.085em;
+
+	--text-specialization: clamp(40px, 4.5vw, 64px);
+	--text-specialization--line-height: 1.08;
+	--text-specialization--letter-spacing: -0.055em;
+
+	--text-description: 0.875rem;
+	--text-description--line-height: 1.75;
+
+	--min-height-specialization-card: 11.875rem;
+
+	--spacing-section-title: 1.75rem;
+	--spacing-section-description: 2.125rem;
 }
 
 @layer components {
 	.page {
 		@apply max-w-page tablet:px-8 desktop:px-10 mx-auto w-full px-4.5;
+	}
+
+	.section-wrapper {
+		@apply text-text border-line flex flex-col gap-[3.75rem] border-b py-22;
 	}
 }
 
@@ -203,4 +219,86 @@ body {
 	height: 1px;
 	background: var(--accent);
 	content: '';
+}
+
+.specialization-card {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	padding: 1.5rem;
+	min-height: var(--min-height-specialization-card);
+	background: var(--surface);
+	border-bottom: 1px solid var(--line);
+	border-right: 1px solid var(--line);
+	position: relative;
+	cursor: pointer;
+	transition:
+		transform 0.2s ease,
+		background-color 0.2s ease,
+		border-color 0.2s ease;
+}
+
+.specialization-card:hover {
+	transform: translateY(-0.25rem);
+	z-index: 1;
+	background: var(--surface-hover);
+}
+
+.projects-card {
+	display: flex;
+	flex-direction: column;
+	min-height: var(--min-height-specialization-card);
+	background: var(--surface);
+	border: 1px solid var(--line);
+	border-radius: 1rem;
+}
+
+.project-image {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	position: relative;
+	aspect-ratio: 8/17;
+	width: 100%;
+	overflow: hidden;
+	border-radius: 1.25rem;
+	border: 1px solid var(--line);
+	cursor: pointer;
+	transition:
+		transform 0.2s ease,
+		background-color 0.2s ease,
+		border-color 0.2s ease;
+}
+
+.project-image:hover {
+	transform: translateY(-0.25rem);
+}
+
+.projects-wrapper {
+	position: relative;
+}
+
+.projects-wrapper::before {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: 50%;
+	width: 39rem;
+	height: 25rem;
+	transform: translateX(-50%);
+	border-radius: 50%;
+	background: radial-gradient(
+		ellipse at center,
+		rgb(53 117 255 / 22%) 0%,
+		rgb(53 117 255 / 10%) 40%,
+		transparent 100%
+	);
+	filter: blur(40px);
+	pointer-events: none;
+	z-index: 0;
+}
+
+.projects-wrapper > figure {
+	position: relative;
+	z-index: 1;
 }
