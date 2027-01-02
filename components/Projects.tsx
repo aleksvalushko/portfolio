@@ -1,23 +1,19 @@
 import { ru } from '@/locales/ru';
 import Image from 'next/image';
 import { ArrowUpRight } from 'lucide-react';
+import { SectionHeader } from '@/components/SectionHeader';
 
 export function Projects({ projects }: { projects: typeof ru.projects }) {
 	return (
 		<section id='projects' className='w-full'>
 			<div className='page'>
 				<div className='section-wrapper'>
-					<div>
-						<p className='eyebrow'>{projects.eyebrow}</p>
-						<h2 className='mt-section-title text-specialization'>
-							{projects.title}
-							<br />
-							<span className='text-accent'>{projects.titleAccent}</span>
-						</h2>
-						<p className='text-muted mt-section-description text-description'>
-							{projects.description}
-						</p>
-					</div>
+					<SectionHeader
+						eyebrow={projects.eyebrow}
+						title={projects.title}
+						titleAccent={projects.titleAccent}
+						description={projects.description}
+					/>
 					<div className='tablet:grid-cols-2 desktop:gap-7 grid items-stretch gap-5'>
 						{projects.items.map((item, index) => (
 							<article

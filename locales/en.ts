@@ -80,9 +80,9 @@ export const en: typeof ru = {
 						caption: 'Main page',
 					},
 					{
-						src: '/projects/family-finances/profile.PNG',
-						alt: 'Profile page',
-						caption: 'Profile page',
+						src: '/projects/family-finances/analytics.PNG',
+						alt: 'Analytics page',
+						caption: 'Analytics page',
 					},
 				],
 			},
@@ -122,6 +122,41 @@ export const en: typeof ru = {
 						caption: 'Settings',
 					},
 				],
+			},
+		],
+	},
+	experience: {
+		eyebrow: 'Experience',
+		title: 'Work',
+		titleAccent: 'experience',
+		items: [
+			{
+				period: '2024 - Present',
+				company: 'UIIP, National Academy of Sciences of Belarus',
+				position: 'Mid-level Frontend Developer',
+				requirements:
+					'Develop scalable interfaces and UI component libraries with Vue 3, Pinia, and Quasar 2, and contribute to architectural decisions.',
+			},
+			{
+				period: '2023 - 2024',
+				company: 'North IT Group',
+				position: 'Mid-level Frontend Developer',
+				requirements:
+					'Built complex SPAs with React, Vue, and TypeScript. Worked with clients, reviewed code, and collaborated with backend, QA, and design teams.',
+			},
+			{
+				period: '2023',
+				company: 'Cyber-Mint · part-time',
+				position: 'Frontend Developer',
+				requirements:
+					'Integrated WebSockets, optimized a rich-text editor, refactored Vue/Vuex modules, and implemented role-based access.',
+			},
+			{
+				period: '2021 - 2023',
+				company: 'National Cadastral Agency · North IT Group',
+				position: 'Frontend Developer',
+				requirements:
+					'Built GIS interfaces with OpenLayers and worked on business logic, data tables, filters, charts, and document exports.',
 			},
 		],
 	},

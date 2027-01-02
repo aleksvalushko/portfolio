@@ -20,7 +20,12 @@ export default async function Home({ params }: PageProps<'/[locale]'>) {
 	return (
 		<>
 			<Header header={t.header} nav={t.nav} locale={locale} />
-			<Main hero={t.hero} specialization={t.specialization} projects={t.projects} />
+			<Main
+				hero={t.hero}
+				specialization={t.specialization}
+				projects={t.projects}
+				experience={t.experience}
+			/>
 			<Footer />
 		</>
 	);

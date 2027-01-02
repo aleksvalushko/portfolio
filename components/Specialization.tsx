@@ -1,22 +1,18 @@
 import { ru } from '@/locales/ru';
 import { ArrowUpRight } from 'lucide-react';
+import { SectionHeader } from '@/components/SectionHeader';
 
 export function Specialization({ specialization }: { specialization: typeof ru.specialization }) {
 	return (
 		<section id='specialization' className='w-full'>
 			<div className='page'>
 				<div className='section-wrapper'>
-					<div>
-						<p className='eyebrow'>{specialization.eyebrow}</p>
-						<h2 className='mt-section-title text-specialization'>
-							{specialization.title}
-							<br />
-							<span className='text-accent'>{specialization.titleAccent}</span>
-						</h2>
-						<p className='text-muted mt-section-description text-description'>
-							{specialization.description}
-						</p>
-					</div>
+					<SectionHeader
+						eyebrow={specialization.eyebrow}
+						title={specialization.title}
+						titleAccent={specialization.titleAccent}
+						description={specialization.description}
+					/>
 					<div className='border-line border-t border-l'>
 						{specialization.items.map((item, index) => (
 							<article key={`${item.title}_${index}`} className='specialization-card'>

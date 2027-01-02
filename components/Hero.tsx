@@ -20,12 +20,12 @@ export function Hero({ hero }: { hero: typeof ru.hero }) {
 						</p>
 						<div className='flex flex-col gap-[0.55rem]'>
 							<button className='actions-button bg-accent hover:bg-accent-hover text-on-accent border-transparent'>
-								Обсудить проект
+								{hero.discuss}
 								<ArrowUpRight className='size-4' />
 							</button>
 							<button className='actions-button border-line text-text hover:bg-surface-hover hover:border-outline-ink'>
 								<ArrowDownToLine className='size-4' />
-								Скачать CV
+								{hero.download}
 							</button>
 						</div>
 					</div>

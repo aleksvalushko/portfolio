@@ -58,7 +58,6 @@
 
 	--breakpoint-tablet: 48rem; /* 768px */
 	--breakpoint-desktop: 64rem; /* 1024px */
-
 	--container-page: 73.75rem;
 
 	--text-header: 0.875rem;
@@ -231,11 +230,9 @@ body {
 	border-bottom: 1px solid var(--line);
 	border-right: 1px solid var(--line);
 	position: relative;
-	cursor: pointer;
 	transition:
 		transform 0.2s ease,
-		background-color 0.2s ease,
-		border-color 0.2s ease;
+		background-color 0.2s ease;
 }
 
 .specialization-card:hover {
@@ -263,11 +260,7 @@ body {
 	overflow: hidden;
 	border-radius: 1.25rem;
 	border: 1px solid var(--line);
-	cursor: pointer;
-	transition:
-		transform 0.2s ease,
-		background-color 0.2s ease,
-		border-color 0.2s ease;
+	transition: transform 0.2s ease;
 }
 
 .project-image:hover {
@@ -301,4 +294,27 @@ body {
 .projects-wrapper > figure {
 	position: relative;
 	z-index: 1;
+}
+
+.experience-card {
+	position: relative;
+	display: grid;
+	grid-template-columns: 1fr 20px;
+	align-items: start;
+	gap: 1rem;
+	border-bottom: 1px solid var(--line);
+	padding: 1.75rem 0;
+	transition: padding 180ms ease;
+
+	.dot {
+		display: block;
+		width: 7px;
+		height: 7px;
+		border-radius: 50%;
+		background: var(--accent);
+	}
+}
+
+.experience-card:hover {
+	padding: 1.75rem 0.5rem;
 }

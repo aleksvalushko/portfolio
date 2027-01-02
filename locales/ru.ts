@@ -78,9 +78,9 @@ export const ru = {
 						caption: 'Главная',
 					},
 					{
-						src: '/projects/family-finances/profile.PNG',
-						alt: 'Страница профиля',
-						caption: 'Профиль',
+						src: '/projects/family-finances/analytics.PNG',
+						alt: 'Страница аналитики',
+						caption: 'Аналитика',
 					},
 				],
 			},
@@ -120,6 +120,41 @@ export const ru = {
 						caption: 'Настройки',
 					},
 				],
+			},
+		],
+	},
+	experience: {
+		eyebrow: 'Опыт',
+		title: 'Опыт',
+		titleAccent: 'работы',
+		items: [
+			{
+				period: '2024 - сейчас',
+				company: 'ОИПИ НАН Беларуси',
+				position: 'Middle Frontend разработчик',
+				requirements:
+					'Vue 3, Pinia и Quasar 2. Разработка масштабируемых интерфейсов, библиотек UI-компонентов и участие в архитектурных решениях.',
+			},
+			{
+				period: '2023 - 2024',
+				company: 'North IT Group',
+				position: 'Middle Frontend разработчик',
+				requirements:
+					'Сложные SPA на React и Vue с TypeScript. Работа с клиентами, code review и тесное взаимодействие с backend, QA и дизайном.',
+			},
+			{
+				period: '2023',
+				company: 'Cyber-Mint · part-time',
+				position: 'Frontend разработчик',
+				requirements:
+					'WebSockets, оптимизация Rich Text Editor, рефакторинг Vue/Vuex-модулей и ролевая модель доступа.',
+			},
+			{
+				period: '2021 - 2023',
+				company: 'НКА · North IT Group',
+				position: 'Frontend разработчик',
+				requirements:
+					'GIS-интерфейсы на OpenLayers, бизнес-логика и data-heavy UI: таблицы, фильтрация, графики и экспорт документов.',
 			},
 		],
 	},
